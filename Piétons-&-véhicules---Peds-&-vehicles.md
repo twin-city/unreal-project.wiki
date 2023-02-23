@@ -36,7 +36,7 @@ A venir 👩‍🔧
 
 The unreal project includes animated pedestrians and vehicles with various physiques, morphologies and skin colours. Thanks to this, images and videos representing an animated city composed of crowds can be extracted, in order to validate counting algorithms for example and to detect potential biases (e.g.: recognition of tall but not small pedestrians). 
 
-For this purpose, we are interested in the [City Sample] project (https://docs.unrealengine.com/5.0/en-US/city-sample-project-unreal-engine-demonstration/) using [MassAI] (https://docs.unrealengine.com/5.1/en-US/mass-entity-in-unreal-engine/).
+For this purpose, we focused on the [City Sample project](https://docs.unrealengine.com/5.0/en-US/city-sample-project-unreal-engine-demonstration/) using [MassAI](https://docs.unrealengine.com/5.1/en-US/mass-entity-in-unreal-engine/).
 
 ## ⚙️ Prerequisites
 
