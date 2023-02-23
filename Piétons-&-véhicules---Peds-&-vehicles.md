@@ -20,6 +20,10 @@ Les ressources qui ont été essentielles :
 - [Comprendre ce que sont les zone graphs](https://dev.epicgames.com/community/learning/tutorials/qz6r/unreal-engine-zonegraph-quick-start-guide) afin de réaliser des circuits sur lesquels les piétons et véhicules navigueront
 - [La chaîne Youtube de Viperdkue5](https://www.youtube.com/@viperdkue5) qui présente très bien les différentes étapes à suivre pour mettre en place ces deux briques techniques.
 
+## ⚠️ Concernant les véhicules
+
+Une [configuration supplémentaire](https://drive.google.com/file/d/1ohnWG7xh5AMfO3C1b3D3N1Hn7L6w589j/edit) à celle présentée par Viperdkue5 a été nécessaire pour que le projet ne crash pas.
+
 ## 🎯 Prochain objectif
 
 Paramétrage dans le [menu](https://github.com/twin-city/unreal-project/wiki/Menu-param%C3%A9trable---Params-Menu) du nombre de piétons et véhicules à représenter.
@@ -51,6 +55,10 @@ A number of plugins had to be installed in Unreal, specified in the resources be
 Resources that were essential: 
 - [Understanding what zone graphs are](https://dev.epicgames.com/community/learning/tutorials/qz6r/unreal-engine-zonegraph-quick-start-guide) in order to make circuits that pedestrians and vehicles will navigate.
 - [Viperdkue5's Youtube channel](https://www.youtube.com/@viperdkue5) which presents very well the different steps to follow to implement these two technical bricks.
+
+## ⚠️ Concerning vehicles
+
+An [additional configuration](https://drive.google.com/file/d/1ohnWG7xh5AMfO3C1b3D3N1Hn7L6w589j/edit) to the one presented by Viperdkue5 was necessary for the project not to crash.
 
 ## 🎯 Next objective
 
