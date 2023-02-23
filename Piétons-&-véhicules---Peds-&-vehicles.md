@@ -62,7 +62,7 @@ An [additional configuration](https://drive.google.com/file/d/1ohnWG7xh5AMfO3C1b
 
 ## 🎯 Next objective
 
-Parameterisation in the [menu](https://github.com/twin-city/unreal-project/wiki/Menu-param%C3%A9trable---Params-Menu) of the number of pedestrians and vehicles to represent.
+Parameterisation in the [menu](https://github.com/twin-city/unreal-project/wiki/Menu-param%C3%A9trable---Params-Menu) of the number of pedestrians and vehicles to spawn.
 
 ### Result
 
