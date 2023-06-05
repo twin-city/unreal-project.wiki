@@ -73,8 +73,8 @@ The aim is to accurately describe the extracted images in order to compare the r
 
 ### 💡 Example
 
-🌜 The metadata file shows 50 pedestrians in the scene, and my algorithm only detected 47. This was a night scene.
-☀️ On the same scene taken in daylight, my model detects the right number. 
+🌜 The metadata file shows 50 pedestrians in my night scene, and my algorithm only detects 47.<br/>
+☀️ On the same scene taken in daylight, my model detects the right number. <br/>
 👉 I can therefore assume that a bias exists depending on the brightness of the images used.
 
 ### 📝 Metadata to be generated
