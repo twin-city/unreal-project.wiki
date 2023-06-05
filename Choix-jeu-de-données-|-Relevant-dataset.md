@@ -2,7 +2,8 @@
 
 ## 🎯 Objectif
 
-Twincity permet aux data scientists en computer vision d'accéder facilement à des données synthétiques correspondant à leurs besoins. L'objectif étant de détecter des biais algorithmiques (exemple : mon algorithme de détection de piétons fonctionne-il aussi bien sur des scènes de jour que de nuit ?), il a été nécessaire d'établir une feuille de route sur les données pertinentes à extraire.
+Twincity permet aux data scientists en computer vision d'accéder facilement à des données synthétiques correspondant à leurs besoins. <br/>
+L'objectif étant de détecter des biais algorithmiques (exemple : mon algorithme de détection de piétons fonctionne-il aussi bien sur des scènes de jour que de nuit ?), il a été nécessaire d'établir une feuille de route sur les données pertinentes à extraire.
 
 ## ⚙️ Critères de sélection
 
@@ -71,7 +72,8 @@ Chaque jeu de données images se voit associer un fichier métadonnées décriva
 
 ## 🎯 Goal
 
-Twincity enables data scientists in computer vision to access easily to synthetic data corresponding to their needs. With the aim of detecting algorithmic biases (e.g. does my pedestrian detection algorithm work equally well on day and night scenes?), it was necessary to draw up a roadmap of the relevant data to be extracted in computer vision.
+Twincity enables data scientists in computer vision to access easily to synthetic data corresponding to their needs. <br/>
+With the aim of detecting algorithmic biases (e.g. does my pedestrian detection algorithm work equally well on day and night scenes?), it was necessary to draw up a roadmap of the relevant data to be extracted in computer vision.
 
 ## ⚙️ Selection criteria
 
