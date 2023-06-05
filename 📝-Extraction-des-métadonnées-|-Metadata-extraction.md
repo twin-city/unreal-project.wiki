@@ -39,7 +39,7 @@ WriteStructToJsonFile peut être appelée dans un Blueprint.
 
 ### 📀 Fonction blueprint pour récupérer les données, les stocker, et les écrire dans un fichier
 
-Une fois le nombre d'images précisées et le bouton "Générer" du menu pressé par l'utilisateur/ice, la fonction blueprint WriteMetaDatas est appelée.<br/>
+Une fois le nombre d'images précisé et le bouton "Générer" du menu pressé par l'utilisateur/ice, la fonction blueprint WriteMetaDatas est appelée.<br/>
 Dans cette fonction, les informations de la caméra, des entités (piétons, personnes au sol, véhicules) sont récupérées et stockées dans la structure MetaData précédemment codée.<br/>
 La fonction WriteStructToJsonFile est appelée avec en paramètre la structure et le chemin du fichier à créer.
 
@@ -65,13 +65,13 @@ Voici un exemple de fichier de métadonnées suite à la génération d'un jeu d
 ***
 
 
-# 🇬🇧 Medata extraction
+# 🇬🇧 Metadata extraction
 
 ## 🎯 Goal
 
 The aim is to accurately describe the extracted images in order to compare the results of the AI model with the real information provided through the generation of a metadata file.
 
-### 💡 Exemple
+### 💡 Example
 
 ☀️ The metadata file shows 50 pedestrians in the scene, and my algorithm only detected 47. This was a night scene.
 🌜 On the same scene taken in daylight, my model detects the right number. 
