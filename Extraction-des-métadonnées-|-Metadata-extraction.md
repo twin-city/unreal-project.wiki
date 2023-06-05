@@ -2,11 +2,11 @@
 
 ## 🎯 Objectif
 
-L'objectif est de décrire les images extraites avec exactitude afin de comparer les résultats du modèle d'IA avec les vraies informations fournies à travers la génération d'un fichier métadonnées.
+L'objectif est de décrire les images extraites avec exactitude afin de comparer les résultats du modèle d'IA avec les vraies informations fournies à travers la génération d'un fichier de métadonnées.
 
 ### 💡 Exemple
 
-☀️ Le fichier métadonnées indiquent que 50 piétons sont présents sur la scène, et mon algorithme n'en a détecté que 47. Il s'agissait d'une scène de nuit.<br/> 
+☀️ Le fichier de métadonnées indiquent que 50 piétons sont présents sur la scène, et mon algorithme n'en a détecté que 47. Il s'agissait d'une scène de nuit.<br/> 
 🌜 Sur la même scène prise de jour, mon modèle en détecte le bon nombre. <br/> 
 👉 Je peux donc partir du postulat qu'un biais existe en fonction de la luminosité des images exploitées.
 
@@ -50,7 +50,7 @@ Chaque piéton / personne au sol se voit associer dans son construction script u
 
 ### 🎯 Résultats attendus
 
-Voici un exemple de fichier métadonnées suite à la génération d'un jeu de données images : 
+Voici un exemple de fichier de métadonnées suite à la génération d'un jeu de données images : 
 
 ![Metadata file example](https://github.com/twin-city/unreal-project/blob/master/demo/metadatas.png)
 
