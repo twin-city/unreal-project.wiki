@@ -27,7 +27,7 @@ Les ressources qui ont été essentielles :
 Une [configuration supplémentaire](https://drive.google.com/file/d/1ohnWG7xh5AMfO3C1b3D3N1Hn7L6w589j/edit) à celle présentée par Viperdkue5 a été nécessaire pour que le projet ne crash pas.
 Egalement, afin que vos véhicules continuent de rouler même lorsqu'il y a des virages, pensez à faire des virages suffisamment grands.
 
-# Ajouter de la variété à vos véhicules
+### Ajouter de la variété à vos véhicules
 
 Afin d'avoir plusieurs types de véhicules circulant, nous avons rajouté au BP_LowResCar un tableau "Vehicles Body" composé de static mesh avec différents visuels.
 
@@ -64,7 +64,7 @@ Resources that were essential:
 An [additional configuration](https://drive.google.com/file/d/1ohnWG7xh5AMfO3C1b3D3N1Hn7L6w589j/edit) to the one presented by Viperdkue5 was necessary for the project not to crash.
 Also, to keep your vehicles moving even when there are bends, remember to make the bends big enough.
 
-# Add variety to your vehicles
+### Add variety to your vehicles
 
 In order to have several types of vehicle on the road, we've added a "Vehicles Body" table to BP_LowResCar, made up of static meshes with different visuals.
 
