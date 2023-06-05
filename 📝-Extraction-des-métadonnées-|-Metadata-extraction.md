@@ -6,8 +6,8 @@ L'objectif est de décrire les images extraites avec exactitude afin de comparer
 
 ### 💡 Exemple
 
-☀️ Le fichier de métadonnées indiquent que 50 piétons sont présents sur la scène, et mon algorithme n'en a détecté que 47. Il s'agissait d'une scène de nuit.<br/> 
-🌜 Sur la même scène prise de jour, mon modèle en détecte le bon nombre. <br/> 
+🌜 Le fichier de métadonnées indiquent que 50 piétons sont présents sur la scène, et mon algorithme n'en a détecté que 47. Il s'agissait d'une scène de nuit.<br/> 
+☀️ Sur la même scène prise de jour, mon modèle en détecte le bon nombre. <br/> 
 👉 Je peux donc partir du postulat qu'un biais existe en fonction de la luminosité des images exploitées.
 
 ### 📝 Métadonnées à générer
@@ -73,8 +73,8 @@ The aim is to accurately describe the extracted images in order to compare the r
 
 ### 💡 Example
 
-☀️ The metadata file shows 50 pedestrians in the scene, and my algorithm only detected 47. This was a night scene.
-🌜 On the same scene taken in daylight, my model detects the right number. 
+🌜 The metadata file shows 50 pedestrians in the scene, and my algorithm only detected 47. This was a night scene.
+☀️ On the same scene taken in daylight, my model detects the right number. 
 👉 I can therefore assume that a bias exists depending on the brightness of the images used.
 
 ### 📝 Metadata to be generated
