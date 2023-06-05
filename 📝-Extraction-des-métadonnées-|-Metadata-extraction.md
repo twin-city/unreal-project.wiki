@@ -106,7 +106,7 @@ WriteStructToJsonFile can be called in a Blueprint.
 
 ### 📀 Blueprint function for retrieving data, storing it and writing it to a file 
 
-Once the number of images has been specified and the "Generate" menu button pressed by the user/ice, the WriteMetaDatas blueprint function is called. <br/>
+Once the number of images has been specified and the "Generate" menu button pressed by the user, the WriteMetaDatas blueprint function is called. <br/>
 In this function, information about the camera and entities (pedestrians, people on the ground, vehicles) is retrieved and stored in the previously coded MetaData structure. <br/>
 The WriteStructToJsonFile function is called with the structure and path of the file to be created as parameters.
 
