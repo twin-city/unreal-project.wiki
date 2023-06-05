@@ -25,6 +25,7 @@ Les cas d'usage retenus étant la détection de piétons ainsi que de personnes 
   - format adapté : images et fichiers
   - annotation des images
   - labels et classes décrivant les images
+  - extraction au format RGB et avec segmentation sémantique pour faire de la détection d'objets d'intérêt
 
 ### 👾 Données générales
 
@@ -93,6 +94,7 @@ Since the use cases selected were the detection of pedestrians and people on the
   - suitable format: images and files
   - image annotation
   - labels and classes describing images
+  - RGB and semantic segmentation extraction for object-of-interest detection
 
 ### 👾 General data
 
