@@ -11,7 +11,7 @@ Pour choisir les données les plus pertinentes à extraire, j'ai procédé à un
 
 Les cas d'usage retenus étant la détection de piétons ainsi que de personnes au sol, les critères retenus étaient les suivants : 
 - ouverture des données possible :
-  - provenance des données réelles : données cadastrales en open source disponibles sur [OpenStreetMap](https://www.openstreetmap.org)
+  - provenance des données réelles permettant la création du jumeau numérique : données cadastrales en open source disponibles sur [OpenStreetMap](https://www.openstreetmap.org)
   - absence de données à caractère personnel : les données représentant les piétons et véhicules sont purement fictives
 - qualité des données extraites en termes de :
    - pertinence
@@ -47,7 +47,7 @@ Dans un premier temps, il a été question de réaliser :
 
 ### 📷 Données plus spécifiques à extraire
 
-Dans un deuxième temps, a été retenue la conception et visualisation des données suivantes : 
+Dans un deuxième temps, ont été retenues la conception et visualisation des données suivantes : 
 - des personnes au sol, afin d'ajouter un nouveau cas d'usage de détection de personnes en danger
 - des variations d'angle et de position de la caméra capturant les images (prise de vue frontale, en plongée, en contre-plongée)
 
@@ -81,7 +81,7 @@ To choose the most relevant data to extract, I used a funnel method, starting wi
 
 Since the use cases selected were the detection of pedestrians and people on the ground, the criteria used were as follows: 
 - data openness :
-  - source of the actual data: open source cadastral data available on [OpenStreetMap](https://www.openstreetmap.org)
+  - source of the real data used to create the digital twin: open source cadastral data available on [OpenStreetMap](https://www.openstreetmap.org)
   - absence of personal data: data representing pedestrians and vehicles is purely fictitious
 - Quality of extracted data in terms of :
    - relevance
