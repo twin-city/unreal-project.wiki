@@ -22,7 +22,7 @@ Une limite a été intégrée pour chaque type d'entités afin de maintenir la f
 
 En computer vision, les variations de luminosité (jour/nuit) et de conditions météorologiques (pluie, de la neige, brouillard, soleil) sont particulièrement utiles afin de complexifier la détection de piétons.
 
-### 💻 Comment nous avons procédé
+### 👩‍🏫 Ressources
 
 Les ressources qui m'ont été utiles :
 - [Le Dynamic Volumetric Sky](https://www.unrealengine.com/marketplace/en-US/product/dynamic-volumetric-sky)
@@ -65,7 +65,7 @@ A limit has been set for each type of entity to keep the project running smoothl
 
 In computer vision, variations in luminosity (day/night) and weather conditions (rain, snow, fog, sun) are particularly useful for making pedestrian detection more complex.
 
-### 💻 How we went about it
+### 👩‍🏫 Ressources
 
 Resources that were useful:
 - [The Dynamic Volumetric Sky](https://www.unrealengine.com/marketplace/en-US/product/dynamic-volumetric-sky)
