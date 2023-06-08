@@ -41,14 +41,14 @@ Afin de réaliser les captures d'images dans Twincity, il a fallu :
 
 ### ⚠️ Difficultés rencontrées
 
-#### Concernant la capture de la même image en RGB et sémantique
+#### 📸 Concernant la capture de la même image en RGB et sémantique
 
 De par l'animation des piétons et véhicules, il a fallu entre les deux captures : 
 - mettre en pause l'animation de chaque entité en mouvement
 - set leur Max Walk Speed à 0 puis la remettre à leur valeur initiale (600)
 Grâce à cela, les piétons ne bougent plus entre la capture RGB et la sémantique. Un délai après les deux captures est arbitrairement défini, afin que les piétons aient le temps de se déplacer entre les duos de captures d'écran.
 
-#### Concernant la génération de couleurs pour la segmentation sémantique
+#### 🎨 Concernant la génération de couleurs pour la segmentation sémantique
 
 Pour avoir une vue différente selon la caméra choisie, il a fallu : 
 - spawn deux post-process volumes
@@ -122,14 +122,14 @@ In order to capture images in Twincity, we had to :
 
 ### ⚠️ Difficulties encountered
 
-#### Capturing the same image in RGB and semantics
+#### 📸 Capturing the same image in RGB and semantics
 
 Due to the animation of pedestrians and vehicles, it was necessary between the two captures : 
 - pause the animation of each moving entity
 - set their Max Walk Speed to 0 and then back to their initial value (600)
 As a result, the pedestrians no longer move between the RGB and semantic captures. A delay after the two captures is arbitrarily set, so that the pedestrians have time to move between the duos of screen captures.
 
-#### Color generation for semantic segmentation
+#### 🎨 Color generation for semantic segmentation
 
 To obtain a different view depending on the camera chosen, we had to : 
 - spawn two post-process volumes
