@@ -101,7 +101,7 @@ Users can play a multitude of different scenarios and scenes to obtain the data 
 
 #### 💡 Examples 
 
-S/he can generate a dataset consisting of 100 daytime images with a crowd of 200 people, then another of 200 images with 5 pedestrians at night in fog. 
+S/he can generate a dataset consisting of 100 daytime images with a crowd of 200 people, then another of 200 images with 5 pedestrians at night in fog.<br/> 
 Pedestrians and vehicles move progressively through the images, making it possible to obtain a varied dataset.<br/>
 
 ### 🫱🏻‍🫲🏿 Replacing ethics at the center of our work
