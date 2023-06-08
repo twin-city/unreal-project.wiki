@@ -21,10 +21,11 @@ Here you will find details of our methodology, resources... to better understand
 ***
 
 # Menu 
-1. [Créer un jeu de données pertinent en computer vision | Create a relevant computer vision dataset](https://github.com/twin-city/unreal-project/wiki/%F0%9F%91%BE-Choix-jeu-de-donn%C3%A9es-%7C-Relevant-dataset)
-2. [Piétons & véhicules | Peds & vehicles](https://github.com/twin-city/unreal-project/wiki/%F0%9F%9A%B6%E2%80%8D%E2%99%80%EF%B8%8F-Pi%C3%A9tons-&-v%C3%A9hicules-%7C-Peds-&-vehicles)
-3. [Extraction des métadonnées | Metadata extraction](https://github.com/twin-city/unreal-project/wiki/%F0%9F%93%9D-Extraction-des-m%C3%A9tadonn%C3%A9es-%7C-Metadata-extraction)
-4. [Menu paramétrable | Params Menu](https://github.com/twin-city/unreal-project/wiki/%F0%9F%96%B1%EF%B8%8F-Menu-param%C3%A9trable-%7C-Params-Menu)
+1. [👾 Créer un jeu de données pertinent en computer vision | Create a relevant computer vision dataset](https://github.com/twin-city/unreal-project/wiki/%F0%9F%91%BE-Choix-jeu-de-donn%C3%A9es-%7C-Relevant-dataset)
+2. [🚶‍♀️ Piétons & véhicules | Peds & vehicles](https://github.com/twin-city/unreal-project/wiki/%F0%9F%9A%B6%E2%80%8D%E2%99%80%EF%B8%8F-Pi%C3%A9tons-&-v%C3%A9hicules-%7C-Peds-&-vehicles)
+3. [📷 Extraction d'images & segmentation sémantique | Pictures extraction & semantic segmentation](https://github.com/twin-city/unreal-project/wiki/%F0%9F%93%B7-Extraction-images-&-segmentation-s%C3%A9mantique-%7C-Pictures-extraction-&-semantic-segmentation)
+4. [📝 Extraction des métadonnées | Metadata extraction](https://github.com/twin-city/unreal-project/wiki/%F0%9F%93%9D-Extraction-des-m%C3%A9tadonn%C3%A9es-%7C-Metadata-extraction)
+5. [🖱️ Menu paramétrable | Params Menu](https://github.com/twin-city/unreal-project/wiki/%F0%9F%96%B1%EF%B8%8F-Menu-param%C3%A9trable-%7C-Params-Menu)
 
 ***
 
