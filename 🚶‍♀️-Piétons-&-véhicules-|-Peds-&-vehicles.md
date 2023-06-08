@@ -15,7 +15,7 @@ Nous avons intégré au projet :
 
 Un certain nombre de Plugins ont dû être installés dans Unreal, précisés dans les ressources ci-dessous.
 
-## 🌟 Ressources
+## 👩‍🏫 Ressources
 
 Les ressources qui ont été essentielles : 
 - [Comprendre ce que sont les zone graphs](https://dev.epicgames.com/community/learning/tutorials/qz6r/unreal-engine-zonegraph-quick-start-guide) afin de réaliser des circuits sur lesquels les piétons et véhicules navigueront
@@ -52,7 +52,7 @@ We have integrated the project :
 
 A number of plugins had to be installed in Unreal, specified in the resources below.
 
-## 🌟 Resources
+## 👩‍🏫 Resources
 
 Resources that were essential: 
 - [Understanding what zone graphs are](https://dev.epicgames.com/community/learning/tutorials/qz6r/unreal-engine-zonegraph-quick-start-guide) in order to make circuits that pedestrians and vehicles will navigate.
