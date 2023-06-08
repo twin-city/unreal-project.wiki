@@ -25,7 +25,7 @@ Les piétons et véhicules se déplacent progressivement sur les images, permett
 
 ### 🫱🏻‍🫲🏿 Replacer l'éthique au coeur de nos travaux
 
-Le générateur de données a été réalisé par un duo mixte ([une développeuse / EIG](https://github.com/JehanneDussert/) et [un développeur](https://github.com/notraore/)). Les données représentent des personnes au physique, morphologie, couleur de peau, taille, variés.<br/><br/>
+Le générateur de données a été réalisé par un duo mixte ([une développeuse / EIG](https://github.com/JehanneDussert/) et [un développeur](https://github.com/notraore/)). Les données représentent des personnes au physique, morphologie, couleur de peau, taille, variés.<br/>
 
 👷 Axes d'amélioration : 
 - obtenir des âges plus variés (actuellement, les piétons ont entre 25 et 50 ans)
@@ -106,7 +106,7 @@ Pedestrians and vehicles move progressively through the images, making it possib
 
 ### 🫱🏻‍🫲🏿 Replacing ethics at the center of our work
 
-The data generator was created by a mixed duo ([a developer / EIG](https://github.com/JehanneDussert/) and [a developer](https://github.com/notraore/)). The data represents people of varying physique, morphology, skin color, height.<br/><br/>
+The data generator was created by a mixed duo ([a developer / EIG](https://github.com/JehanneDussert/) and [a developer](https://github.com/notraore/)). The data represents people of varying physique, morphology, skin color, height.<br/>
 
 👷 Areas for improvement: 
 - obtain more varied ages (currently, pedestrians are between 25 and 50 years old)
