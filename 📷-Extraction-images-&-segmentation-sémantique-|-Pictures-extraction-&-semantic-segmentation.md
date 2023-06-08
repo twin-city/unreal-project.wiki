@@ -133,7 +133,7 @@ As a result, the pedestrians no longer move between the RGB and semantic capture
 
 To obtain a different view depending on the camera chosen, we had to : 
 - spawn two post-process volumes
-- define a Material called PPM_CustomDepthFull to create a Mask of 255 colors (created by hand)
+- define a Material called PPM_CustomDepthFull to create a Mask of 255 colors (handmade)
 - associate the PPM_CustomDepthFull with one of the two cameras
 - set the Render CustomDepth Pass to True and define the CustomDepth Stencil Value for each segmented element.
 
