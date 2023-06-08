@@ -106,7 +106,7 @@ Pedestrians and vehicles move progressively through the images, making it possib
 
 ### 🫱🏻‍🫲🏿 Replacing ethics at the center of our work
 
-The data generator was created by a mixed duo ([a developer / EIG](https://github.com/JehanneDussert/) and [a developer](https://github.com/notraore/)). The data represents people of varying physique, morphology, skin color, height.<br/>
+The data generator was created by a mixed duo ([a woman developer / EIG](https://github.com/JehanneDussert/) and [a man developer](https://github.com/notraore/)). The data represents people of varying physique, morphology, skin color, height.<br/>
 
 👷 Areas for improvement: 
 - obtain more varied ages (currently, pedestrians are between 25 and 50 years old)
