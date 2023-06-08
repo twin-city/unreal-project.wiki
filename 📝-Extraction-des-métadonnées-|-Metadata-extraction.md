@@ -48,6 +48,11 @@ La fonction WriteStructToJsonFile est appelée avec en paramètre la structure e
 L'intérêt de choisir une [TMap<int, FString>](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TMap/) pour stocker l'ID et le code RGB est que la key (l'ID) sera unique.<br/>
 Chaque piéton / personne au sol se voit associer dans son construction script un code RGB de type Linear Color. La map associe ainsi l'ID unique du piéton à sa linear color et est stockée dans la structure.
 
+### 👩‍🏫 Ressources utiles
+
+- [UE5 C++ 1 - Comment Lire et Écrire Fichiers Text avec C++? - Unreal Engine Tutoriel Éditeur CPP](https://www.youtube.com/watch?v=_d2KW7UCf1Y&t=187s)
+- [UE5 C++ 2 - Comment Lire et Écrire Fichiers Json avec C++? - Unreal Engine Tutoriel Éditeur CPP](https://www.youtube.com/watch?v=Zpf5Bpe0GbE)
+
 ### 🎯 Résultats attendus
 
 Voici un exemple de fichier de métadonnées suite à la génération d'un jeu de données images : 
@@ -55,11 +60,6 @@ Voici un exemple de fichier de métadonnées suite à la génération d'un jeu d
 ![Metadata file example](https://github.com/twin-city/unreal-project/blob/master/demo/metadatas.png)
 
 👷 Amélioration possible : la date pourrait être au format ISO 8601 "YYYY-MM-DD” “HH:MM:SS" pour plus de clarté.
-
-### 👩‍🏫 Ressources utiles
-
-- [UE5 C++ 1 - Comment Lire et Écrire Fichiers Text avec C++? - Unreal Engine Tutoriel Éditeur CPP](https://www.youtube.com/watch?v=_d2KW7UCf1Y&t=187s)
-- [UE5 C++ 2 - Comment Lire et Écrire Fichiers Json avec C++? - Unreal Engine Tutoriel Éditeur CPP](https://www.youtube.com/watch?v=Zpf5Bpe0GbE)
 
 
 ***
@@ -115,6 +115,11 @@ The WriteStructToJsonFile function is called with the structure and path of the 
 The advantage of choosing a [TMap<int, FString>](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TMap/) to store the ID and RGB code is that the key (ID) will be unique. <br/>
 Each pedestrian/person on the ground is assigned a Linear Color RGB code in its construction script. The map thus associates the pedestrian's unique ID with its linear color and is stored in the structure.
 
+### 👩‍🏫 Useful resources
+
+- [UE5 C++ 1 - How to Read and Write Text Files with C++? - Unreal Engine CPP Editor Tutorial](https://www.youtube.com/watch?v=YcTa_wMjCzY&t=62s)
+- [UE5 C++ 2 - How do I read and write Json files with C++? - Unreal Engine CPP Editor Tutorial](https://www.youtube.com/watch?v=4wJ45mrzrkM)
+
 ### 🎯 Expected results
 
 Here's an example of a metadata file generated from an image dataset: 
@@ -122,8 +127,3 @@ Here's an example of a metadata file generated from an image dataset:
 ![Metadata file example](https://github.com/twin-city/unreal-project/blob/master/demo/metadatas.png)
 
 👷 Possible improvement: the date could be in ISO 8601 "YYYY-MM-DD" "HH:MM:SS" format for greater clarity.
-
-### 👩‍🏫 Useful resources
-
-- [UE5 C++ 1 - How to Read and Write Text Files with C++? - Unreal Engine CPP Editor Tutorial](https://www.youtube.com/watch?v=YcTa_wMjCzY&t=62s)
-- [UE5 C++ 2 - How do I read and write Json files with C++? - Unreal Engine CPP Editor Tutorial](https://www.youtube.com/watch?v=4wJ45mrzrkM)
